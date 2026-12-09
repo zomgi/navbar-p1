@@ -19,10 +19,10 @@ branch: main
 # 仓库必须自己提前创建，如果打算长期使用本软件，建议每个人都创建一个新的仓库作为图片存储
 # e.g 'https://github.com/liuzi6612/image?branch=main'
 # gitlab e.g 'https://gitlab.com/liuzi6612/image?branch=main&projectId=1001'
-imageRepoUrl: ''
+imageRepoUrl: 'https://github.com/zomgi/img-navbar-p1?branch=main'
 
 # 只有GitHub pages用户需要设置为true， 其他建议设置为 false
-hashMode: true
+hashMode: false
 
 # 一旦填写认为你是自有部署，Fork 不要填写
 address: ''
